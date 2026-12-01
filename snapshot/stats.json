@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-11-01T11:31:46.056Z",
+  "generated_at": "2026-12-01T23:16:41.526Z",
   "source": "https://mycluj.e-primariaclujnapoca.ro/",
   "totals": {
-    "tickets": 217401,
-    "open": 2174,
-    "closed": 215227,
-    "events": 222356,
-    "with_measured_resolution": 4916
+    "tickets": 219706,
+    "open": 2377,
+    "closed": 217329,
+    "events": 226470,
+    "with_measured_resolution": 6703
   },
   "date_range": {
     "first_ticket": "2017-03-22",
-    "latest_ticket": "2026-11-01"
+    "latest_ticket": "2026-12-01"
   },
-  "database_size": "335 MB",
+  "database_size": "340 MB",
   "by_year": [
     {
       "year": 2017,
@@ -52,25 +52,25 @@
     },
     {
       "year": 2026,
-      "tickets": 25276
+      "tickets": 27581
     }
   ],
   "by_status": [
     {
       "status": "C|Favorabil",
-      "tickets": 189026
+      "tickets": 190951
     },
     {
       "status": "C|Partial",
-      "tickets": 12613
+      "tickets": 12615
     },
     {
       "status": "C|Transferata operatorului",
-      "tickets": 10053
+      "tickets": 10228
     },
     {
       "status": "O|In lucru",
-      "tickets": 2151
+      "tickets": 2351
     },
     {
       "status": "C|Nefavorabil",
@@ -82,93 +82,93 @@
     },
     {
       "status": "O|Noua",
-      "tickets": 23
+      "tickets": 26
     }
   ],
   "by_category": [
     {
       "id": 16,
       "name": "Parcări neregulamentare",
-      "tickets": 41102,
-      "open": 133
+      "tickets": 41621,
+      "open": 163
     },
     {
       "id": 9,
       "name": "Străzi/Alei/Trotuare/Poduri",
-      "tickets": 40247,
-      "open": 429
+      "tickets": 40645,
+      "open": 518
     },
     {
       "id": 8,
       "name": "Spații verzi/Parcuri",
-      "tickets": 25970,
-      "open": 177
+      "tickets": 26150,
+      "open": 151
     },
     {
       "id": 13,
       "name": "Altele",
-      "tickets": 19175,
-      "open": 401
+      "tickets": 19305,
+      "open": 416
     },
     {
       "id": 7,
       "name": "Salubritate",
-      "tickets": 18351,
-      "open": 497
+      "tickets": 18595,
+      "open": 571
     },
     {
       "id": 11,
       "name": "Semnalizare rutieră",
-      "tickets": 14447,
-      "open": 89
+      "tickets": 14566,
+      "open": 90
     },
     {
       "id": 4,
       "name": "Iluminat public",
-      "tickets": 13469,
-      "open": 117
+      "tickets": 13740,
+      "open": 131
     },
     {
       "id": 5,
       "name": "Parcări/Parking-uri",
-      "tickets": 13370,
-      "open": 87
+      "tickets": 13455,
+      "open": 86
     },
     {
       "id": 2,
       "name": "Depozitări deşeuri",
-      "tickets": 9686,
-      "open": 94
+      "tickets": 9774,
+      "open": 89
     },
     {
       "id": 3,
       "name": "Construcții/lucrări neautorizate; organizare şantier",
-      "tickets": 7772,
-      "open": 99
+      "tickets": 7845,
+      "open": 110
     },
     {
       "id": 15,
       "name": "Transport public (CTP)",
-      "tickets": 6530,
+      "tickets": 6659,
       "open": 0
     },
     {
       "id": 14,
       "name": "Rețele de apă/canalizare (CAS)",
-      "tickets": 3188,
+      "tickets": 3234,
       "open": 0
     },
     {
       "id": 12,
       "name": "Tulburarea liniștii publice",
-      "tickets": 2193,
-      "open": 48
+      "tickets": 2201,
+      "open": 46
     },
     {
       "id": 1,
       "name": "Asistență socială",
-      "tickets": 820,
-      "open": 3
+      "tickets": 833,
+      "open": 5
     },
     {
       "id": 10,
@@ -179,8 +179,8 @@
     {
       "id": 6,
       "name": "Persoane fără adăpost sau care apelează la mila publicului",
-      "tickets": 301,
-      "open": 0
+      "tickets": 303,
+      "open": 1
     }
   ]
 }
