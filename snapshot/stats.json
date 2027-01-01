@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-01T23:16:41.526Z",
+  "generated_at": "2027-01-01T13:16:42.659Z",
   "source": "https://mycluj.e-primariaclujnapoca.ro/",
   "totals": {
-    "tickets": 219706,
-    "open": 2377,
-    "closed": 217329,
-    "events": 226470,
-    "with_measured_resolution": 6703
+    "tickets": 221247,
+    "open": 2017,
+    "closed": 219230,
+    "events": 238603,
+    "with_measured_resolution": 8435
   },
   "date_range": {
     "first_ticket": "2017-03-22",
-    "latest_ticket": "2026-12-01"
+    "latest_ticket": "2027-01-01"
   },
-  "database_size": "340 MB",
+  "database_size": "354 MB",
   "by_year": [
     {
       "year": 2017,
@@ -52,135 +52,143 @@
     },
     {
       "year": 2026,
-      "tickets": 27581
+      "tickets": 29117
+    },
+    {
+      "year": 2027,
+      "tickets": 5
     }
   ],
   "by_status": [
     {
       "status": "C|Favorabil",
-      "tickets": 190951
+      "tickets": 182305
     },
     {
       "status": "C|Partial",
-      "tickets": 12615
+      "tickets": 12617
+    },
+    {
+      "status": "C|Finalizata",
+      "tickets": 10479
     },
     {
       "status": "C|Transferata operatorului",
-      "tickets": 10228
-    },
-    {
-      "status": "O|In lucru",
-      "tickets": 2351
+      "tickets": 10292
     },
     {
       "status": "C|Nefavorabil",
-      "tickets": 2039
+      "tickets": 2040
+    },
+    {
+      "status": "O|In lucru",
+      "tickets": 1988
     },
     {
       "status": "C|Respinsa",
-      "tickets": 1496
+      "tickets": 1497
     },
     {
       "status": "O|Noua",
-      "tickets": 26
+      "tickets": 29
     }
   ],
   "by_category": [
     {
       "id": 16,
       "name": "Parcări neregulamentare",
-      "tickets": 41621,
-      "open": 163
+      "tickets": 41932,
+      "open": 83
     },
     {
       "id": 9,
       "name": "Străzi/Alei/Trotuare/Poduri",
-      "tickets": 40645,
-      "open": 518
+      "tickets": 40938,
+      "open": 490
     },
     {
       "id": 8,
       "name": "Spații verzi/Parcuri",
-      "tickets": 26150,
-      "open": 151
+      "tickets": 26250,
+      "open": 115
     },
     {
       "id": 13,
       "name": "Altele",
-      "tickets": 19305,
-      "open": 416
+      "tickets": 19415,
+      "open": 403
     },
     {
       "id": 7,
       "name": "Salubritate",
-      "tickets": 18595,
-      "open": 571
+      "tickets": 18820,
+      "open": 499
     },
     {
       "id": 11,
       "name": "Semnalizare rutieră",
-      "tickets": 14566,
-      "open": 90
+      "tickets": 14647,
+      "open": 40
     },
     {
       "id": 4,
       "name": "Iluminat public",
-      "tickets": 13740,
-      "open": 131
+      "tickets": 13894,
+      "open": 113
     },
     {
       "id": 5,
       "name": "Parcări/Parking-uri",
-      "tickets": 13455,
-      "open": 86
+      "tickets": 13525,
+      "open": 64
     },
     {
       "id": 2,
       "name": "Depozitări deşeuri",
-      "tickets": 9774,
-      "open": 89
+      "tickets": 9847,
+      "open": 66
     },
     {
       "id": 3,
       "name": "Construcții/lucrări neautorizate; organizare şantier",
-      "tickets": 7845,
-      "open": 110
+      "tickets": 7885,
+      "open": 90
     },
     {
       "id": 15,
       "name": "Transport public (CTP)",
-      "tickets": 6659,
+      "tickets": 6701,
       "open": 0
     },
     {
       "id": 14,
       "name": "Rețele de apă/canalizare (CAS)",
-      "tickets": 3234,
+      "tickets": 3256,
       "open": 0
     },
     {
       "id": 12,
       "name": "Tulburarea liniștii publice",
-      "tickets": 2201,
+      "tickets": 2209,
       "open": 46
     },
     {
       "id": 1,
       "name": "Asistență socială",
-      "tickets": 833,
-      "open": 5
+      "tickets": 837,
+      "open": 4
     },
     {
       "id": 10,
       "name": "Taxe și impozite",
-      "tickets": 780,
-      "open": 0
+      "tickets": 784,
+      "open": 1
     },
     {
       "id": 6,
       "name": "Persoane fără adăpost sau care apelează la mila publicului",
-      "tickets": 303,
-      "open": 1
+      "tickets": 307,
+      "open": 3
     }
   ]
 }
